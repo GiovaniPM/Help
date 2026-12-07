@@ -4,6 +4,7 @@
 abdulmanan.isclog-viewer
 adamhartford.vscode-base64
 amillard98.specflow-tools
+anthropic.claude-code
 arjun.swagger-viewer
 batisteo.vscode-django
 bereketsemagn.lunar
@@ -35,6 +36,7 @@ georgejames.iris-rest-api-explorer
 georgejames.isfs-root-tuner
 georgejames.isfs-studio-style-workspace
 georgejames.objectscript-class-view
+georgejames.serv-ai
 georgejames.thefoldingstuff
 georgejames.vscode-deltanji
 georgejames.vscode-serenji
@@ -42,8 +44,8 @@ georgejames.webterminal-vscode
 github.remotehub
 goessner.mdmath
 golang.go
-google.gemini-cli-vscode-ide-companion
 google.geminicodeassist
+grongierisc.vscode-objectscript-search
 gruntfuggly.todo-tree
 imgildev.vscode-json-flow
 intersystems-community.iris-jupyter-server
@@ -99,6 +101,7 @@ ms-vscode.cpptools
 ms-vscode.cpptools-extension-pack
 ms-vscode.cpptools-themes
 ms-vscode.live-server
+ms-vscode.makefile-tools
 ms-vscode.powershell
 ms-vscode.remote-explorer
 ms-vscode.remote-repositories
@@ -123,15 +126,14 @@ simonsiefke.svg-preview
 swifmobi.cacherelationship
 teamsdevapp.ms-teams-vscode-extension
 tintinweb.graphviz-interactive-preview
+tomoki1207.pdf
 tomoyukim.vscode-mermaid-editor
-twxs.cmake
 vscjava.migrate-java-to-azure
 vscjava.vscode-gradle
 vscjava.vscode-java-debug
 vscjava.vscode-java-dependency
 vscjava.vscode-java-pack
 vscjava.vscode-java-test
-vscjava.vscode-java-upgrade
 vscjava.vscode-maven
 vsls-contrib.gistfs
 vstirbu.vscode-mermaid-preview

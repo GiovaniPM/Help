@@ -1,7 +1,7 @@
 @echo off 
 REM =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= 
 REM DESKTOP-MGAILV5 
-REM Capturado em: 13/06/2026 08:54 
+REM Capturado em: 07/12/2026 19:18 
 REM =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-= 
 choco install audacity -y 
 choco install autohotkey -y 
@@ -18,6 +18,9 @@ choco install chocolateygui -y
 choco install chocolatey-misc-helpers.extension -y 
 choco install chocolatey-visualstudio.extension -y 
 choco install chocolatey-windowsupdate.extension -y 
+choco install claude-code -y 
+choco install cmake -y 
+choco install cmake.install -y 
 choco install ConEmu -y 
 choco install corretto17jdk -y 
 choco install cpu-z -y 
@@ -62,6 +65,7 @@ choco install KB2919442 -y
 choco install KB2999226 -y 
 choco install KB3033929 -y 
 choco install KB3035131 -y 
+choco install kitty -y 
 choco install marble -y 
 choco install miktex -y 
 choco install miktex.install -y 
@@ -82,14 +86,14 @@ choco install openssh -y
 choco install PartitionMasterFree -y 
 choco install pdfcreator -y 
 choco install postman -y 
-choco install projectlibre -y 
-choco install projectlibre.install -y 
 choco install putty.install -y 
 choco install python -y 
 choco install python2 -y 
 choco install python3 -y 
 choco install python313 -y 
 choco install python314 -y 
+choco install python315 -y 
+choco install rainmeter -y 
 choco install rufus -y 
 choco install slack -y 
 choco install speedtest -y 
@@ -100,6 +104,7 @@ choco install sumatrapdf -y
 choco install sumatrapdf.install -y 
 choco install swiftforwindows -y 
 choco install sysinternals -y 
+choco install systeminformer -y 
 choco install tartool -y 
 choco install tcpipmanager -y 
 choco install tcpipmanager.install -y 
@@ -114,7 +119,7 @@ choco install ventoy -y
 choco install vim -y 
 choco install visualstudio2019buildtools -y 
 choco install visualstudio2019-workload-vctools -y 
-choco install visualstudio2022community -y 
+choco install visualstudio2026community -y 
 choco install visualstudio-installer -y 
 choco install vscode -y 
 choco install vscode.install -y 
